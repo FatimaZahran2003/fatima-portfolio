@@ -20,11 +20,11 @@ npm run preview
 ```
 
 ## Replace the 8 project images
-The eight SVG placeholders are in `public/images/`:
-- `geniflora-01.svg` to `geniflora-04.svg`
-- `yallaeat-01.svg` to `yallaeat-04.svg`
+The eight PNG placeholders are in `public/images/`:
+- `geniflora-01.png` to `geniflora-04.png`
+- `yallaeat-01.png` to `yallaeat-04.png`
 
-You can replace them with your own screenshots. Easiest method: keep the same filenames and extensions as `.svg`, or update the image paths in `src/App.jsx` if you use `.png`, `.jpg`, or `.webp`. For screenshots, 16:10 or 4:3 images generally work well.
+You can replace them with your own screenshots. Easiest method: keep the same filenames and extensions as `.png`, or update the image paths in `src/App.jsx` if you use `.png`, `.jpg`, or `.webp`. For screenshots, 16:10 or 4:3 images generally work well.
 
 ## Before publishing
 1. In `src/App.jsx`, replace `YOUR_EMAIL@example.com` with your professional email address.

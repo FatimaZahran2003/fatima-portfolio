@@ -11,7 +11,12 @@ const projects = [
     category: 'flutter',
     summary: 'A plant information and hybridization support platform combining agricultural knowledge with genomic data analysis workflows.',
     tags: ['Flutter', 'Python / Flask', 'Firebase', 'Genomic Data'],
-    icon: Sprout, theme: 'plant', images: ['/images/geniflora-01.png','/images/geniflora-02.png','/images/geniflora-03.png','/images/geniflora-04.png'],
+    icon: Sprout, theme: 'plant', images: [
+  `${import.meta.env.BASE_URL}images/geniflora-01.png`,
+  `${import.meta.env.BASE_URL}images/geniflora-02.png`,
+  `${import.meta.env.BASE_URL}images/geniflora-03.png`,
+  `${import.meta.env.BASE_URL}images/geniflora-04.png`
+],
     overview: 'Geniflora is a bilingual plant information and hybridization support system designed to help users explore plant knowledge and research workflows in one place.',
     features: [
        ' Browse and search plant information, countries, plant varieties, and common diseases through an organized, user-friendly interface',
@@ -34,7 +39,13 @@ const projects = [
     category: 'dotnet',
     summary: 'An Arabic-first restaurant ordering experience with chatbot-oriented workflows, order tracking, and administrative tools.',
     tags: ['C#', 'ASP.NET Core', 'Entity Framework Core', 'SQL'],
-    icon: UtensilsCrossed, theme: 'food', images: ['/images/yallaeat-01.png','/images/yallaeat-02.png','/images/yallaeat-03.png','/images/yallaeat-04.png','/images/yallaeat-05.png'],
+    icon: UtensilsCrossed, theme: 'food', images: [
+  `${import.meta.env.BASE_URL}images/yallaeat-01.png`,
+  `${import.meta.env.BASE_URL}images/yallaeat-02.png`,
+  `${import.meta.env.BASE_URL}images/yallaeat-03.png`,
+  `${import.meta.env.BASE_URL}images/yallaeat-04.png`,
+  `${import.meta.env.BASE_URL}images/yallaeat-05.png`
+],
     overview: 'YallaEat.AI is a restaurant web application focused on making menu discovery and ordering more conversational, with customer-facing order tools and administrative workflows.',
     features: [
       'Arabic right-to-left chatbot interface and conversation handling.',
